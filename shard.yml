@@ -1,0 +1,10 @@
+name: ara6094
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Walking & Cycling Mobility Guide — Safety guide for pedestrians and cyclists (ARA 6094, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6094:
+    main: src/main.cr
