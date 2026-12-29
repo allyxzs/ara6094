@@ -1,0 +1,33 @@
+{
+ "n": 6094,
+ "name": "Walking & Cycling Mobility Guide",
+ "function": "Safety guide for pedestrians and cyclists",
+ "palette": "#fb7185",
+ "layout": "shield",
+ "port": 60940,
+ "defaults": [
+  40.0,
+  14.0,
+  2.0,
+  10.0
+ ],
+ "result": [
+  26.0,
+  2.6,
+  34.0,
+  35.0
+ ],
+ "inputs": [
+  "Safety topics to review",
+  "Topics already reviewed",
+  "Topics reviewed per week",
+  "Weeks of review"
+ ],
+ "outputs": [
+  "Still to review",
+  "Needed per week",
+  "Projected reviewed",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 10 L98 24 V56 C98 82 80 98 60 108 C40 98 22 82 22 56 V24 Z\" fill=\"none\" stroke=\"#fb7185\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M42 58 l13 13 l24-28\" fill=\"none\" stroke=\"#fb7185\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+}
